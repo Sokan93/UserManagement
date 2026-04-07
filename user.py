@@ -14,6 +14,12 @@ class User:
     def login(self):
         print(f"{self.name} has logged in")
 
+    def to_dict(self):
+        return {
+        "name": self.name,
+        "email": self.__email
+    }
+
 john = User("John", "not@anemail", "pass123")
 print(john.get_email())
 john.login()
